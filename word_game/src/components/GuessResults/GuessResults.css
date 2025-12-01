@@ -1,0 +1,9 @@
+.GuessResult-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* overflow-y: scroll; */
+  align-items: center;
+  height: 50vh;
+  padding: 13px;
+}
